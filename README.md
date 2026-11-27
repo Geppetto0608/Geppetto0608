@@ -16,6 +16,7 @@ I build learning-based robotic systems that connect
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--5072--2807-111111?style=for-the-badge\&logo=orcid)](https://orcid.org/0009-0005-5072-2807)
 [![Lab](https://img.shields.io/badge/UNICON_Lab-Hanyang-111111?style=for-the-badge)](https://unicon.hanyang.ac.kr/members)
 [![Email](https://img.shields.io/badge/Email-phj990608%40hanyang.ac.kr-111111?style=for-the-badge\&logo=gmail)](mailto:phj990608@hanyang.ac.kr)
+[![Profile Views](https://komarev.com/ghpvc/?username=Geppetto0608\&style=for-the-badge\&color=111111)](https://github.com/Geppetto0608)
 
 </div>
 
@@ -28,8 +29,22 @@ I am an Integrated M.S.-Ph.D. student (since Sep. 2025) in the Department of Art
 My research focuses on robotics, sensors, VLA, reinforcement learning, and autonomous driving — motion/behavior prediction, learning-based planning and control, and simulation. I care about systems that move beyond isolated algorithms: from **simulation and optimization** to **ROS2-based deployment**, **edge AI**, and **real-world robot experiments**.
 
 ```text
-Robotics AI · Control · VLA/VLM · RL · ROS2 · UAVs · LiDAR Optimization · Autonomous Driving · Edge AI
+Robotics AI · Control · VLA/VLM · RL · ROS2 · UAVs · Sensor Optimization · Autonomous Driving · Edge Systems
 ```
+
+---
+
+## Research & Engineering Interests
+
+| Area                                    | Focus                                                                 |
+| --------------------------------------- | --------------------------------------------------------------------- |
+| **Robotics & Autonomous Systems**       | ROS2, robot software architecture, real-world deployment              |
+| **AI Control & Reinforcement Learning** | learning-based control, policy learning, adaptive systems             |
+| **Vision-Language-Action Models**       | robot manipulation, imitation learning, VLA/VLM-based control         |
+| **Autonomous Driving**                  | motion/behavior prediction, learning-based planning & control, VLM context priors |
+| **UAV Dynamics Learning**               | few-shot adaptation, residual learning, simulation-to-target transfer |
+| **Sensor Placement Optimization**       | LiDAR deployment, MILP, Greedy, IQL/MAPPO, infrastructure sensing     |
+| **Edge AI Systems**                     | Jetson, Android interfaces, real-time monitoring, Wi-Fi streaming     |
 
 ---
 
@@ -68,11 +83,22 @@ Robotics AI · Control · VLA/VLM · RL · ROS2 · UAVs · LiDAR Optimization ·
 
 ## Research & Projects
 
-### UAV Response Prediction under Maneuver Shift
-PX4 SITL + Gazebo flight-log pipeline (~19k transitions), excitation-aware source selection (5,303 transitions), and Ridge-based open-loop recursive rollout prediction (25–800 steps).
+### Few-shot UAV Dynamics Learning under Maneuver Shift
+Data-efficient drone response prediction using source selection, residual learning, and few-shot target adaptation. *(IJCAS 2026, ICCAS 2026)*
+
+* PX4 SITL + Gazebo / MATLAB simulation data — flight-log pipeline of ~19k transitions
+* Reduced-order UAV dynamics modeling
+* Excitation-aware source selection for transfer learning (5,303 selected transitions)
+* Ridge-based open-loop recursive rollout prediction over 25–800 steps
+* Residual adaptation with limited target data
 
 ### [3D LiDAR Optimal Deployment](https://github.com/Geppetto0608/3D-LiDAR-optimal-deployment)
-Multi-LiDAR placement for road environments using Open3D ray-casting visibility (30 m, 360°×26.9°). IQL reaches 89.4% mean coverage; constrained MAPPO reaches **99.64 ± 0.28%** at K=5 with all constraints satisfied (5/5).
+Optimization-based multi-LiDAR placement for road environments and autonomous infrastructure sensing. *(ICAIIC 2026, CICS 2025/2026)*
+
+* Open3D ray-casting visibility analysis (30 m, 360° × 26.9° FoV)
+* Coverage-based deployment evaluation
+* Comparison between mathematical optimization (**MILP**, **Greedy**, candidate-based) and learning-based approaches
+* Decentralized MARL: IQL reaches 89.4% mean coverage; constrained MAPPO reaches **99.64 ± 0.28%** at K=5 with all constraints satisfied (5/5)
 
 ### VLM-Prior Authority Allocation for Level-3 Driving
 Offline VLM context weights for risk estimation, allocating control between longitudinal (CTG + MPC) and lateral (DLQR + RL residual) controllers.
@@ -83,16 +109,37 @@ PyTorch Transformer encoder for multi-agent future trajectory prediction using a
 ### Multi-LiDAR Mobile Robot Localization
 3× RoboSense 3D LiDAR + IMU on ROS: extrinsic calibration, FAST-LIO, PTP time synchronization, and timestamp error diagnosis.
 
-### ROS2 Autonomous Wheelchair & [Edge Mobility Monitor](https://github.com/Geppetto0608/edge-mobility-monitor)
-ROS2/Nav2 navigation with LiDAR integration, plus Jetson–Android real-time video and status streaming.
+### ROS2 Autonomous Wheelchair
+ROS2/Nav2-based autonomous navigation with LiDAR sensor integration, connected to the Edge Mobility Monitor for remote supervision.
+
+### [Edge Mobility Monitor](https://github.com/Geppetto0608/edge-mobility-monitor)
+Real-time **Jetson–Android monitoring system** for mobility platforms.
+
+* ROS2-based status monitoring
+* Android UI for edge device visualization
+* Wi-Fi communication and real-time video streaming pipeline
+* Jetson-based edge AI integration
 
 ### VLA / LeRobot Robot Arm Manipulation
-uFactory Lite6 with ROS2 control; camera-based pick-and-place demonstrations collected as LeRobot datasets for imitation learning and VLA policy training.
+Robot manipulation experiments using **uFactory Lite6**, **Isaac Sim**, and real-world demonstrations.
+
+* ROS2-based Lite6 control
+* Camera-based pick-and-place demonstrations collected as LeRobot datasets
+* Imitation learning and Vision-Language-Action policy training
+* Simulation-to-real manipulation pipeline
+
+### [YOLO Example](https://github.com/Geppetto0608/YOLO-example)
+Computer-vision learning examples covering YOLO detection, segmentation, Google Colab webcam inference, YouTube video inference, and VLM analysis.
+
+* KITTI-format label conversion and YOLO training workflow
+* Real-time Colab webcam inference examples
+* VLM-based image understanding workflow
 
 ### Other Public Repositories
-- [YOLO Example](https://github.com/Geppetto0608/YOLO-example) — YOLO detection/segmentation, KITTI conversion, Colab webcam inference, VLM workflows
 - [GLIM Mapping for ROS2](https://github.com/Geppetto0608/glim_with_mapping_ros_2_ros2) — RoboSense ROS1 bag conversion, dual-LiDAR TF merging, GLIM mapping, PCD/PGM export
 - [Open-CV Class](https://github.com/Geppetto0608/Open-CV_Class) — OpenCV and ROS computer vision class materials
+
+> Public repositories and reproducible artifacts for the UAV, VLA, and autonomous-driving work are to be added.
 
 **Industry & lab projects:** nano-mobility field demonstration, snow-removal robot (Seoul Facilities Corporation), smart glasses, and more.
 
@@ -140,7 +187,9 @@ uFactory Lite6 with ROS2 control; camera-based pick-and-place demonstrations col
 ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-111111?style=for-the-badge\&logo=nvidia)
 ![CUDA](https://img.shields.io/badge/CUDA-111111?style=for-the-badge\&logo=nvidia)
 ![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge\&logo=docker)
+![Android](https://img.shields.io/badge/Android-111111?style=for-the-badge\&logo=android)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge\&logo=ubuntu)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge\&logo=linux)
 ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge\&logo=git)
 
 </div>
@@ -154,9 +203,26 @@ uFactory Lite6 with ROS2 control; camera-based pick-and-place demonstrations col
 ```text
 > Data-efficient UAV response prediction under maneuver shift
 > VLA-based robot arm manipulation (LeRobot, Lite6)
-> Multi-LiDAR deployment optimization with MARL
+> Multi-LiDAR / multi-sensor deployment optimization with MARL
 > VLM-informed control authority allocation for autonomous driving
+> ROS2-based autonomous mobility systems
+> Jetson-based real-time robot monitoring
 ```
+
+---
+
+## Repository Focus
+
+<div align="center">
+
+| Project Type           | Keywords                                           |
+| ---------------------- | -------------------------------------------------- |
+| **Robotics Software**  | ROS2, Jetson, Android, real-time monitoring        |
+| **Autonomous Systems** | LiDAR placement, UAV dynamics, sensor optimization, motion prediction |
+| **Learning Systems**   | RL, VLA/VLM, residual learning, imitation learning |
+| **Simulation**         | Isaac Sim, PX4, Gazebo, MATLAB, vehicle simulation |
+
+</div>
 
 ---
 
